@@ -22,6 +22,7 @@ No additional assembly needed from Part 1.
 ### Test Equipment
 * Fluke Digital Multi-meter
 * Arduino software
+* Timer
 
 ### Test Procedure
 
@@ -41,14 +42,16 @@ The Arduino program created in Part 1 IV was modified to displace an "X" before 
 An Arduino code was written to control both of the robot motors in order to move the robot forward at a slow, medium, and fast speed. This was done by altering the output value of the PWM pins, thereby varying the duty cycle and ultimately the output speed of the robot motors.
 
 #### Part 2 VII: 
-
+Utilizing the code written in Part 2 VI, the time it took for the robot to travel forward ten floor tiles at each speed was measured and recorded.
 
 #### Part 2 VIII: 
+An Arduino code was written to allow the robot to turn left, right, and in reverse by altering the state of the digital input pins, (i.e varying the state of some pins from HIGH to LOW and vice versa to alter the direction of motor turning). These functionalities were was demonstrated by writing a code to move the robot in a square.
 
 #### Part 2 X: 
+An Arduino code was written to make the robot travel 10 feet, and then reverse back 10 feet. This was done by varying the digital input pins that control the direction of the motors. 
 
 #### Part 2 XII:
-
+An Arduino code was written to make the robot drive straight for 5 feet, and stop when it drives over some black tape. This was accomplished by combining the light sensor values for both tile and black tape measured in Part 1 as well as the robot speeds from Part 2, and combining both into one functional code.
 
 ### Test Results
 #### Part 1:
