@@ -54,11 +54,33 @@ An Arduino code was written to make the robot travel 10 feet, and then reverse b
 An Arduino code was written to make the robot drive straight for 5 feet, and stop when it drives over some black tape. This was accomplished by combining the light sensor values for both tile and black tape measured in Part 1 as well as the robot speeds from Part 2, and combining both into one functional code.
 
 ### Test Results
-#### Part 1 II:
+#### Part 1 II and III:
 ![](https://github.com/apke227/BAE-305-Lab-6/blob/master/Light%20Sensor%20Values.png)
 
-#### Part 2:
+#### Part 1 IV:
+![](https://github.com/apke227/BAE-305-Lab-6/blob/master/Part%201a.png)
 
+#### Part 1 V:
+![](https://github.com/apke227/BAE-305-Lab-6/blob/master/Part%201b(1).png)
+![](https://github.com/apke227/BAE-305-Lab-6/blob/master/Part%201b(2).png)
+
+#### Part 2 VI:
+![](https://github.com/apke227/BAE-305-Lab-6/blob/master/Part%202a.png)
+
+#### Part 2 VII:
+![](https://github.com/apke227/BAE-305-Lab-6/blob/master/Robot%20Times.png)
+
+#### Part 2 VIII:
+![](https://github.com/apke227/BAE-305-Lab-6/blob/master/Part%202c(1).png)
+![](https://github.com/apke227/BAE-305-Lab-6/blob/master/Part%202c(2).png)
+
+#### Part 2 X:
+![](https://github.com/apke227/BAE-305-Lab-6/blob/master/Part%202e(1).png)
+![](https://github.com/apke227/BAE-305-Lab-6/blob/master/Part%202e(2).png)
+
+#### Part 2 XII:
+![](https://github.com/apke227/BAE-305-Lab-6/blob/master/Part%202f(1).png)
+![](https://github.com/apke227/BAE-305-Lab-6/blob/master/Part%202f(2).png)
 
 
 ### Discussion
