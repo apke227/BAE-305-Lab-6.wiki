@@ -3,25 +3,51 @@
 ## By: Greta Phillips, Alyssa Kelly 
 
 ### Summary
-
+The objective of this lab was to become familiar with the procedures involved in using the line sensors on the SensorTag robot, as well as controlling the movement of the robot. Part one of the lab involved reading the line following sensor output using the Arduino, comparing those results to the results obtained by measuring the output voltage with a multi-meter, and eventually using the Arduino voltage output readings to detect the difference between the tile floor and black tape. Part two of the lab involved writing code in Arduino to control the movement of the robot to transverse several specified courses. In order to move the robot using Arduino code, the HIGH/LOW state controllers of each input digital pin, as well as the PWM setting of the analog input pins must be known and altered. This information was given in two charts located in the lab manual, specifying the function of each pin of the H-bridge as well as how to set pins in combination to perform certain actions.
  
 ### Materials
-
+* SensorTag robot built during Lab 2
+* Computer with functioning Aruduino program
+* Arduino Pro Mini board
+* Black Tape
 
 ### Assembly Procedures
 
 #### Part 1:
-
+Powered on SensorTag robot assembled during Lab 2. No additional assembly needed.
 
 #### Part 2:
+No additional assembly needed from Part 1.
 
 ### Test Equipment
+* Fluke Digital Multi-meter
+* Arduino software
 
 ### Test Procedure
 
-#### Part 1: 
+#### Part 1 II: 
+With the robot sitting on the black lab bench surface exposed to ambient light, the voltage signal produced by the left and right side light sensors was measured using a digital multi-meter. This process was repeated for both the left and right side sensors when a flashlight was shown over the light sensor (full light exposure) as well as with the light sensors covered (no light exposure).
 
-#### Part 2: 
+#### Part 1 III: 
+With the robot on the ground, the multi meter was used to record the voltage signal produced by the line sensors over the white floor tiles as well as the black electrical tape. Only ambient lighting was considered, full light exposure and no light exposure were not considered in this portion of the lab.
+
+#### Part 1 IV:
+A program was created in Arduino that would read the left and right line following sensors and display both sensor values in the serial monitor in two separate columns.
+
+#### Part 1 V:
+The Arduino program created in Part 1 IV was modified to displace an "X" before the sensor value if the sensor is on top of the tape and an "O" if the sensor is not on top of the tape (i.e on top of the white tile).
+
+#### Part 2 VI:
+An Arduino code was written to control both of the robot motors in order to move the robot forward at a slow, medium, and fast speed. This was done by altering the output value of the PWM pins, thereby varying the duty cycle and ultimately the output speed of the robot motors.
+
+#### Part 2 VII: 
+
+
+#### Part 2 VIII: 
+
+#### Part 2 X: 
+
+#### Part 2 XII:
 
 
 ### Test Results
