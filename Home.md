@@ -54,8 +54,8 @@ An Arduino code was written to make the robot travel 10 feet, and then reverse b
 An Arduino code was written to make the robot drive straight for 5 feet, and stop when it drives over some black tape. This was accomplished by combining the light sensor values for both tile and black tape measured in Part 1 as well as the robot speeds from Part 2, and combining both into one functional code.
 
 ### Test Results
-#### Part 1:
-
+#### Part 1 II:
+[] ! (https://github.com/apke227/BAE-305-Lab-6/blob/master/Light%20Sensor%20Values.png)
 
 #### Part 2:
 
