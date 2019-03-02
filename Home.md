@@ -55,7 +55,7 @@ An Arduino code was written to make the robot drive straight for 5 feet, and sto
 
 ### Test Results
 #### Part 1 II:
-[] ! (https://github.com/apke227/BAE-305-Lab-6/blob/master/Light%20Sensor%20Values.png)
+![](https://github.com/apke227/BAE-305-Lab-6/blob/master/Light%20Sensor%20Values.png)
 
 #### Part 2:
 
